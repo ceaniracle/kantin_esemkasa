@@ -1,0 +1,97 @@
+/* user/style.css */
+
+/* --- Variabel Warna Tema Biru --- */
+:root {
+    --primary-blue: #007bff; /* Biru Primer (misal: tombol utama, header) */
+    --light-blue: #e9f5ff;  /* Biru Sangat Muda (misal: background body) */
+    --secondary-blue: #0056b3; /* Biru Gelap (hover state) */
+    --warning-color: #ffc107;  /* Kuning (tetap baik untuk keranjang/notif) */
+}
+
+/* --- Global Styling --- */
+body {
+    background-color: var(--light-blue); /* Latar belakang biru muda */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- Navbar (Header) --- */
+.navbar-dark {
+    background-color: var(--primary-blue) !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Shadow untuk kedalaman */
+}
+
+.navbar-brand, .navbar-brand:hover {
+    color: white !important;
+    font-weight: 600;
+}
+
+/* Tombol Keranjang */
+#keranjang-btn {
+    background-color: var(--warning-color);
+    border-color: var(--warning-color);
+    color: #212529; /* Teks gelap pada kuning */
+    font-weight: bold;
+    border-radius: 8px; /* Sudut sedikit melengkung */
+    transition: background-color 0.2s;
+}
+#keranjang-btn:hover {
+    background-color: #e0a800; /* Sedikit lebih gelap saat hover */
+    border-color: #e0a800;
+}
+
+/* --- Card Kantin (Area Pilih Kantin) --- */
+.card-kantin {
+    border: 1px solid #ced4da;
+    border-radius: 12px; /* Sudut melengkung */
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.card-kantin:hover {
+    transform: translateY(-5px) scale(1.02); /* Naik dan membesar sedikit */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Shadow lebih kuat saat hover */
+}
+
+.card-kantin .card-title {
+    color: var(--primary-blue);
+    font-weight: 700;
+}
+
+/* --- Tombol Aksi --- */
+.btn-success {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    transition: background-color 0.2s;
+}
+.btn-success:hover {
+    background-color: var(--secondary-blue);
+    border-color: var(--secondary-blue);
+}
+
+/* Tombol Kembali Menu */
+.btn-back {
+    position: sticky;
+    top: 10px;
+    z-index: 10;
+    border-radius: 8px;
+    /* Memberikan kontras dengan warna putih */
+    background-color: white; 
+    border-color: #ced4da;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Modal Checkout (Keranjang) --- */
+.modal-header.bg-success {
+    background-color: var(--primary-blue) !important;
+}
+
+/* Ringkasan Total */
+.border.p-3.mt-3.bg-light.rounded {
+    border: 2px solid var(--primary-blue) !important;
+    background-color: #f0f8ff !important; /* Latar biru muda khusus ringkasan */
+}
+
+.text-success.fs-5 {
+    color: var(--secondary-blue) !important; /* Total keseluruhan dengan biru gelap */
+    font-size: 1.25rem;
+}
